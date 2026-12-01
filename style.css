@@ -1,0 +1,14 @@
+.aviso h2 {
+    font-family: system-ui, sans-serif;
+    line-height: 1.2;
+    text-shadow: 1px 2px 3px rgb(100, 142, 255);
+    text-transform: uppercase;
+}
+
+.aviso p {
+    display: block;
+    text-align: start;
+    letter-spacing: 0.04em;
+    font-weight: bold;
+}
+
