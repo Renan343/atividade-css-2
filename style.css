@@ -1,8 +1,16 @@
+html {
+    font-size: 100%;
+}
+
+@font-face {
+    font-family: 'CustomFont' ;
+    src: url(Merosa.otf);
+}
+
 .aviso h2 {
-    font-family: system-ui, sans-serif;
+    font-family: "Tektur";
     line-height: 1.2;
     text-shadow: 1px 2px 3px rgb(100, 142, 255);
-    text-transform: uppercase;
 }
 
 .aviso p {
@@ -12,3 +20,6 @@
     font-weight: bold;
 }
 
+.importante {
+    font-family: 'CustomFont';
+}
