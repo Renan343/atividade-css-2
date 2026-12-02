@@ -18,8 +18,14 @@ html {
     text-align: start;
     letter-spacing: 0.04em;
     font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    width: 200px;
 }
 
-.importante {
+.aviso p.importante, .importante {
     font-family: 'CustomFont';
+    font-weight: 400;
 }
+
